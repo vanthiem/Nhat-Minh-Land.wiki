@@ -31,7 +31,7 @@ Legacy Garden Nguyễn Xiển đem cuộc sống tiện nghi cho cư dân bởi 
 ### 2/ Thiết kế nổi bật với hệ thống nhà phố và shophouse đẳng cấp bậc nhất
 Bên trong dự án gồm đa dạng các tổ hợp shophouse, nhà phố liền kề đáp ứng mọi nhu cầu sử dụng của khách hàng, thiết kế thông minh, hiện đại, tối đa hóa không gian rộng rãi, thoáng đãng cùng với hệ thống tiện ích [tuy](http://d.hatena.ne.jp/keyword/tuy)ệt vời đã làm nên một Legacy Garden đáng để đầu tư.
 
-![Liền kề Legacy Garden Nguyễn Xiển](https://cdn-4.ohay.tv/imgs/91f813c54c8045a2aeb6/728.jpg)
+![Liền kề Legacy Garden Nguyễn Xiển](https://cdn-4.ohay.tv/imgs/91f813c54c8045a2aeb6/728.jpg) \.
 _Liền kề Legacy Garden Nguyễn Xiển_
 
 Nhà phố [shophouse Legacy Garden Nguyễn Xiển](https://nhatminhland.net/bai-viet/tong-quan-shophouse-legacy-garden-nguyen-xien.html) được thiết kế với 05 tầng thông thoáng và rộng rãi. Có 2 mặt tiền rộng 5m lại có thêm vỉa hè đáp ứng được nhu cầu kinh doanh của khách hàng. Hơn nữa, dự án lại nằm trong khu đô thị lớn với nhiều loại hình chung cư, biệt thự, liền kề. Bên cạnh đó là nhiều khu đô thị lớn như The Manor [Central Park](http://d.hatena.ne.jp/keyword/Central%20Park), Khu đô thị Đại Kim, cư dân sắp tới chắc chắn sẽ rất đông đúc. Đây sẽ là nguồn khách hàng chính của shophouse trong tương lai.
