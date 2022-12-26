@@ -16,8 +16,9 @@ Hình thức sở hữu: sổ hồng vĩnh viễn
 Đánh giá, lý do nên đầu tư vào Legacy Garden Nguyễn Xiển
 
 1/ Vị trí vàng trong chiến lược quy hoạch phát triển phía Tây Nam Hà Nội
+-> ![Vị trí dự án Legacy Garden Nguyễn Xiển](https://cdn-4.ohay.tv/imgs/e4865a59be344970aec6/728.jpg)
+Vị trí dự án Legacy Garden Nguyễn Xiển <-
 
-Vị trí dự án Legacy Garden Nguyễn Xiển
 Dự án [Legacy Garden Nguyễn Xiển](https://haianhland.com/co-nen-dau-tu-shophouse-legacy-garden-nguyen-xien.html) nằm tại lô đất N02 trong Khu đô thị mới Hạ Đình Ngõ 214 Nguyễn Xiển, thuộc Tân Triều, Thanh Trì Hà Nội. Với vị trí được quy hoạch cực kỳ đắc địa còn lại phía Tây Nam thành phố với 2 con đường lớn 30m quy hoạch bao quanh dự án [khi](http://d.hatena.ne.jp/keyword/khi)ến cho vị trí của dự án cũng như những dãy shophouse trung tâm trở nên đắc địa nhất khu vực hiện nay.
 
 Legacy Garden Nguyễn Xiển đem cuộc sống tiện nghi cho cư dân bởi các nhu cầu thiết yếu về giáo dục, y tế, thương mại, giải trí được đáp ứng tối đa. Một loạt trường học, đại học: Mầm non, tiểu học Thanh Xuân Nam; THPT chuyên Khoa học Tự nhiên, ĐH Xã Hội & Nhân Văn, ĐH Kiến Trúc… chỉ trong bán kính 1,8km. Nhiều bệnh viện đầu ngành định vị ngay gần dự án như: Bv Y Học Cổ Truyền Quân Đội, Bv Đại học Y Hà Nội, Bv Bộ Xây Dựng…
