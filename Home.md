@@ -1,1 +1,5 @@
-Welcome to the Nhat-Minh-Land wiki!
+[Nhật Minh Land](https://nhatminhland.net/) xây dựng và trưởng thành trong thời điểm [bất động sản](https://batdongsan68.net/) Việt Nam có nhiều biến động và thách thức. Với mong muốn là một cầu nối giữa Chủ đầu tư và Khách hàng Nhật Minh Land luôn lấy chữ Tâm và chữ Tín được đặt nên hàng đầu. Là đối tác tin cậy của Chủ đầu tư và mang đến cho Khách hàng những sản phẩm Bất động sản chất lượng, pháp lý minh bạch, tiện ích vượt trội, chủ đầu tư uy tín với phong cách làm việc chuyên nghiệp nhất.
+
+Nhật Minh Land không ngừng lỗ lực để mang đến cho quý khách hàng những sản phẩm chất lượng. Và chất lượng là lời khẳng định với giá trị & sứ mệnh của chúng tôi.
+
+Nhật Minh Land tận tâm phục vụ !!!
