@@ -1,4 +1,5 @@
 Cho thuê kinh doanh các shophouse [The Manor Central Park Nguyễn Xiển](https://nhatminhland.net/du-an/the-manor-central-park-nguyen-xien.html), HN (đối diện đại học Thăng Long, khu đô thị Eco Green Nguyễn Xiển).
+
 Xem thêm: [Cho thuê biệt thự, liền kề, shophouse The manor Central Park Nguyễn Xiển](https://nhatminhland.net/gl/cho-thue-biet-thu-lien-ke-shophouse-the-manor-central-park-nguyen-xien.html)
 * Thiết kế nội thất sang trọng hiện đại.
 * Tự hào số 1 cho thuê The Manor Central Park Nguyễn Xiển.
