@@ -1,5 +1,5 @@
 [Cho thuê biệt thự, liền kề, shophouse The Manor Central Park Nguyễn Xiển](https://nhatminhland.net/gl/cho-thue-biet-thu-lien-ke-shophouse-the-manor-central-park-nguyen-xien.html) với giá cực kỳ hấp dẫn chỉ từ 20-30 triệu/tháng, để nhận giá thuê & loại hình căn hộ tại The Manor Central Park xiển tốt nhất vui lòng liên hệ: 0931377388.
-------------
+
 **Giá thuê Shophouse The Manor Central Park Nguyễn Xiển**
 * Shophouse 75m²: Giá 20tr-30tr/tháng.
 * Shophouse 99m²: Giá 40tr/tháng.
