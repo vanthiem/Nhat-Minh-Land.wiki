@@ -23,10 +23,8 @@ Cam kết:
 
 Tất cả các căn đều đã hoàn thiện nội thất cơ bản. Những căn full đồ giá có thể sẽ cao hơn. Tiền thuê có thể thương lượng. Cam kết người thuê không phải chịu bất kỳ khoản phí phát sinh nào.
 
-Liên hệ ---------
-
+Liên hệ 
 Trần Thanh Hải - Chuyên gia BĐS cao cấp
-
 Điện thoại: 0931377388
------
+
 Đăng tin [bất động sản](https://batdongsan68.net/) miễn phí tại https://batdongsan68.net/
